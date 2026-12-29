@@ -31,6 +31,12 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+#__next {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
 * {
   box-sizing: border-box;
   padding: 0;
