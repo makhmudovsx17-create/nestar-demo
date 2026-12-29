@@ -5,7 +5,6 @@ import { light } from "@/scss/MaterialTheme";
 import { useState } from "react";
 
 export default function App({ Component, pageProps }: AppProps) {
-    console.log("APP COMPONENT");
     //@ts-ignore
     const [theme, setTheme] = useState(createTheme(light));
 
