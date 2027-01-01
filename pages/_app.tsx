@@ -7,6 +7,8 @@ import { useState } from "react";
 import "../scss/app.scss";
 //@ts-ignore
 import "../scss/pc/main.scss";
+//@ts-ignore
+import "../scss/mobile/main.scss";
 
 export default function App({ Component, pageProps }: AppProps) {
     //@ts-ignore
