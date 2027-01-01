@@ -3,6 +3,8 @@ import { ThemeProvider, createTheme } from "@mui/material/styles";
 import { CssBaseline } from "@mui/material";
 import { light } from "@/scss/MaterialTheme";
 import { useState } from "react";
+import { ApolloProvider } from "@apollo/client";
+import client from "@/apollo/client";
 //@ts-ignore
 import "../scss/app.scss";
 //@ts-ignore
@@ -16,9 +18,11 @@ export default function App({ Component, pageProps }: AppProps) {
 
     // Socket.io, Redux, Mui ...
     return (
-        <ThemeProvider theme={theme}>
-            <CssBaseline />
-            <Component {...pageProps} />
-        </ThemeProvider>
+        <ApolloProvider client={client}>
+            <ThemeProvider theme={theme}>
+                <CssBaseline />
+                <Component {...pageProps} />
+            </ThemeProvider>
+        </ApolloProvider>
     );
 }
